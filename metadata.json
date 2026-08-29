@@ -1,0 +1,6 @@
+{
+  "name": "ArmorIQ Dashboard",
+  "description": "Blast Radius Guardian control plane for autonomous SRE agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
